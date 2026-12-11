@@ -1,0 +1,5 @@
+interface:
+  display_name: "IndexTTS-2.5 voice cloning (local)"
+  short_description: "Clone a voice from a short recording and read lines with emotion, locally with IndexTTS-2.5"
+policy:
+  allow_implicit_invocation: true
